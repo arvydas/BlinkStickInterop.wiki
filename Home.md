@@ -23,4 +23,9 @@ Else
 End If
 ```
 
+## Advanced Usage
+
+* [[BlinkStick Pro frames]]
+
+
 [API reference documentation](http://arvydas.github.io/BlinkStickInterop/)
