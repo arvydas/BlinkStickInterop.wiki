@@ -26,6 +26,7 @@ End If
 ## Advanced Usage
 
 * [[BlinkStick Pro frames]]
+* [[Buffered mode]]
 
 
 [API reference documentation](http://arvydas.github.io/BlinkStickInterop/)
